@@ -1,4 +1,3 @@
-## Future Features
 - [ ] More Customization
     - [ ] width on different screen sizes
     - [ ] svg download option
